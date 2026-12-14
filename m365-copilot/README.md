@@ -34,9 +34,17 @@ The vault grants **Key Vault Secrets User** to Microsoft's service principal `8e
 
 The confidential client's redirect URIs are Microsoft's callbacks: `https://teams.microsoft.com/api/platform/v1.0/oAuthRedirect` and `https://global.consent.azure-apim.net/redirect`. No `Scopes` secret is needed: a request without scopes gets the user's full Flowie permissions, as in the app.
 
-## Still to do before submission
+## Status
 
-1. Partner Center access with completed business verification and enrolment in the Microsoft 365 and Copilot program (Sovos's account).
-2. Intake form (needs the Partner Center ID), then Microsoft sends the next steps.
-3. Create the Key Vault and the confidential client, and add the client to prod exchange-api.
-4. Test the package in a Microsoft 365 test tenant (Developer Portal app validation, then a real sign-in and tool calls).
+Done:
+
+- Confidential client `microsoft-copilot-mcp` live in staging and production exchange-api; staging sign-in, `tools/list` and refresh tested end to end.
+- Azure Key Vault created in Sovos's Azure tenant, with Secrets User for Microsoft's service principal.
+- Partner Center: Manager access on Sovos's account; certification intake form submitted.
+
+Still to do before submission:
+
+1. Enrol the Sovos seller account that will publish the offer in the **Microsoft 365 and Copilot** program (Account settings > Identifiers > Publisher > Add program). Only an owner of that seller account can add it.
+2. Fill the vault with the five secrets above. The client secret is entered by hand in the Azure portal, never through scripts or AI tools.
+3. Test the package in a Microsoft 365 tenant (Developer Portal app validation, then a real sign-in and tool calls) and take the 1366x768 screenshots.
+4. Create the **Apps and Agents for M365 and Copilot** offer with `SUBMISSION.md`.

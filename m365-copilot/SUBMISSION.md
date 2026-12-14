@@ -10,7 +10,7 @@ Form: "MCP server certification intake form", linked from https://learn.microsof
 |---|---|
 | Contact | Yann Ravel-Sibillot, Flowie (a Sovos company) |
 | Company / publisher | Sovos, for Flowie SAS (Flowie is part of Sovos) |
-| Partner Center ID (Seller ID) | Sovos's ID, from its Partner Center admin |
+| Partner Center ID (Seller ID) | Sovos's Partner ID and the ID of the Sovos seller account that publishes the offer (Partner Center > Account settings > Identifiers) |
 | Legal vetting completed | Yes |
 | Package ready | Yes, `dist/flowie-m365.zip` built by `build.py` |
 | MCP server URL | https://back.p2p-flowie.com/agent-hub/mcp |
