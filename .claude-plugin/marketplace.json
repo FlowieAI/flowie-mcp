@@ -1,0 +1,15 @@
+{
+  "name": "flowie",
+  "description": "Flowie's plugin for Claude: invoicing compliant in 150 countries through Sovos, order-to-cash and procure-to-pay.",
+  "owner": {
+    "name": "Flowie SAS",
+    "url": "https://get-flowie.com"
+  },
+  "plugins": [
+    {
+      "name": "flowie",
+      "source": "./claude-plugin",
+      "description": "Create customer invoices and send them compliant in 150 countries through Sovos, then follow them to payment. Plus procure-to-pay: approvals, purchase orders, suppliers, budgets."
+    }
+  ]
+}

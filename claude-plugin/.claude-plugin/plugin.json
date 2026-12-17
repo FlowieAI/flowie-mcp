@@ -1,0 +1,25 @@
+{
+  "name": "flowie",
+  "displayName": "Flowie",
+  "version": "1.0.0",
+  "description": "Create customer invoices and send them compliant in 150 countries through Sovos, then follow them to payment. Plus procure-to-pay: approvals, purchase orders, suppliers, budgets.",
+  "author": {
+    "name": "Flowie SAS",
+    "url": "https://get-flowie.com"
+  },
+  "homepage": "https://get-flowie.com",
+  "repository": "https://github.com/FlowieAI/flowie-mcp",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://get-flowie.com/legal/privacy",
+  "keywords": [
+    "e-invoicing",
+    "invoicing",
+    "order-to-cash",
+    "procure-to-pay",
+    "accounts-payable",
+    "accounts-receivable",
+    "peppol",
+    "sovos"
+  ]
+}

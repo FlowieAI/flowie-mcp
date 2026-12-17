@@ -41,6 +41,14 @@ Full, copy-ready configuration for every client: <https://docs.get-flowie.com/mc
 
 The Microsoft 365 app package for MCP server certification (Copilot Studio, Microsoft Foundry, Microsoft 365 Copilot) is in [m365-copilot/](m365-copilot/).
 
+## Claude plugin
+
+The Flowie plugin for Claude (Claude Code, Cowork, claude.ai) is in [claude-plugin/](claude-plugin/): the Flowie App server plus a get-started skill. In Claude Code:
+
+```
+/plugin install flowie --marketplace FlowieAI/flowie-mcp
+```
+
 ## Environments
 
 | | Production | Staging / sandbox |

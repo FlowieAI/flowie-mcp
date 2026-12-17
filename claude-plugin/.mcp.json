@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flowie": {
+      "type": "http",
+      "url": "https://back.p2p-flowie.com/agent-hub/mcp"
+    }
+  }
+}
